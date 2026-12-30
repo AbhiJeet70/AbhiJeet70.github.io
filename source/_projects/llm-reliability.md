@@ -8,6 +8,8 @@ category: research
 permalink: /projects/llm-reliability/
 ---
 
+I do this work in the [THREADS Lab](https://threadslab.org/) at Brock University with Prof. Naser Ezzati-Jivan.
+
 I give many language models the same tasks and compare how they respond, to study how fair and how reliable their decisions are.
 
 The evaluation pipeline runs commercial and open-weight models through one workflow. It checks for missing and duplicate answers, retries failures, and resumes from where it stopped. So far it has collected more than 245,000 responses.

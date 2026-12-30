@@ -2,7 +2,7 @@ cv:
   name: Abhijeet Dhali
   label: AI security and reliability researcher
   email: abhi041096@gmail.com
-  location: Ontario, Canada
+  location: Toronto, Ontario
   summary: AI researcher with four peer-reviewed papers on model security, now studying the reliability of large language models and looking for an industry role in AI development.
 
   social_networks:
@@ -15,11 +15,12 @@ cv:
     Experience:
       - company: Interconnect Dynamics and Brock University
         position: Mitacs Accelerate Research Intern
-        location: Ontario, Canada
-        start_date: 2026-06
+        location: St. Catharines, Ontario
+        date: 2026-12
+        summary: Completed December 2026. Supervised by Prof. Naser Ezzati-Jivan, [THREADS Lab](https://threadslab.org/).
         highlights:
-          - Define and document requirements for a web application that extracts bills of materials from engineering documents.
-          - Build REST APIs with Python and FastAPI, and deploy the application in Docker on Google Cloud GPUs.
+          - Defined and documented requirements for a web application that extracts bills of materials from engineering documents.
+          - Built REST APIs with Python and FastAPI, and deployed the application in Docker on Google Cloud GPUs.
           - Compared open-weight and commercial AI models. Extraction accuracy was 95–99% on the documents tested, checked against supplier inventory.
 
       - company: Department of Computer Science, Brock University
@@ -27,7 +28,7 @@ cv:
         location: St. Catharines, Ontario
         start_date: 2023-09
         highlights:
-          - Built Python workflows to evaluate fairness and reliability in large language models across 245,000+ responses.
+          - Built Python workflows to evaluate fairness and reliability in large language models across 245,000+ responses, in the [THREADS Lab](https://threadslab.org/).
           - Built training and evaluation pipelines for graph neural networks, wrote four peer-reviewed papers and published the code.
           - Automated checks for missing and duplicate responses, with retries and checkpoints so experiments can resume.
 
@@ -49,7 +50,7 @@ cv:
         end_date: 2025
         highlights:
           - Average 95%.
-          - "Thesis: Enhancing Robustness of Graph Neural Networks Against Evasive Backdoor Attacks. Supervised by Prof. Renata Queiroz Dividino."
+          - "Thesis: [Enhancing Robustness of Graph Neural Networks Against Evasive Backdoor Attacks](https://hdl.handle.net/10464/19694). Supervised by [Prof. Renata Queiroz Dividino](https://sites.google.com/view/renatadividino/home)."
 
       - institution: Chittagong University of Engineering and Technology
         location: Bangladesh
@@ -78,6 +79,12 @@ cv:
         awarder: Brock University
       - title: Brock International Fellowship
         awarder: Brock University
+
+    Certificates:
+      - name: Mitacs Accelerate Program
+        issuer: Mitacs
+        date: 2026-12
+        url: /assets/pdf/mitacs-accelerate-certificate.pdf
 
     Skills:
       - name: AI and data

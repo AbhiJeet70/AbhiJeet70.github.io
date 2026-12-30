@@ -8,10 +8,14 @@ category: applied
 permalink: /projects/document-extraction/
 ---
 
-Through a Mitacs internship with Interconnect Dynamics, I'm building a web application that pulls bills of materials out of engineering documents.
+Through a Mitacs Accelerate internship with Interconnect Dynamics, supervised by Prof. Naser Ezzati-Jivan, I built a web application that pulls bills of materials out of engineering documents. The [THREADS Lab](https://threadslab.org/tabs/research/) lists the project as RapidBOM.
 
-- I define requirements with the company, build the APIs, and deploy the application on Google Cloud GPUs.
+- I defined requirements with the company, built the APIs, and deployed the application on Google Cloud GPUs.
 - I compared open-weight and commercial AI models. Extraction accuracy was **95–99%** on the documents tested, checked against supplier inventory.
-- I investigate failed requests and memory problems, then confirm each fix with automated tests.
+- I investigated failed requests and memory problems, then confirmed each fix with automated tests.
 
 **Tools:** Python, FastAPI, Docker, Google Cloud
+
+I completed the Mitacs Accelerate program on December 14, 2026.
+
+[Certificate (PDF)](/assets/pdf/mitacs-accelerate-certificate.pdf) · [THREADS Lab project list](https://threadslab.org/tabs/research/)
