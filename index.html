@@ -1,124 +1,141 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Abhijeet Dhali - computer science graduate student, AI researcher, and technical professional."
-    />
-    <meta
-      name="keywords"
-      content="Abhijeet Dhali, Portfolio, Machine Learning, Graph Neural Networks, Technical Support, Research"
-    />
-    <meta name="author" content="Abhijeet Dhali" />
-    <title>Abhijeet Dhali | Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              ink: "#111827",
-              surface: "#f7f8fb",
-              accent: "#0f766e"
-            },
-            boxShadow: {
-              soft: "0 16px 60px rgba(15, 23, 42, 0.10)"
-            }
-          }
-        }
-      };
-    </script>
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    <style>
-      :root {
-        color-scheme: light;
-        font-family:
-          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", sans-serif;
-        text-rendering: optimizeLegibility;
-        scroll-behavior: smooth;
-      }
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhijeet Dhali · AI security and reliability researcher</title>
+<meta name="description" content="AI researcher with four peer-reviewed papers on model security, looking to apply that research to AI products in industry. Ontario, Canada.">
+<meta property="og:title" content="Abhijeet Dhali · AI security and reliability researcher">
+<meta property="og:description" content="AI security and reliability researcher, moving into AI development.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c2a20'/%3E%3Crect y='12' width='32' height='8' fill='%23f1e7d3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#0c2a20">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap bar">
+  <a class="brand" href="#main">Abhijeet Dhali</a>
+  <nav aria-label="Main"><a href="#sprout">Research</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
 
-      :root.dark {
-        color-scheme: dark;
-      }
+<main id="main">
+<section class="wrap hero">
+  <div class="pitch">
+    <h1>Abhijeet Dhali</h1>
+    <p class="role">AI security and reliability researcher, moving into AI development</p>
+    <p>I research how AI models fail. Now I want to build ones that hold up. Based in Ontario, Canada, and looking for an industry role.</p>
+    <div class="actions"><a class="btn" href="#sprout">See my research</a><a href="https://www.linkedin.com/in/abhijeet-dhali">LinkedIn</a><a href="https://github.com/AbhiJeet70">GitHub</a><a href="https://scholar.google.ca/citations?user=NV-Km9cAAAAJ&amp;hl=en">Google Scholar</a></div>
+  </div>
+  <img src="images/abhijeet.jpg" width="776" height="1040" alt="Abhijeet Dhali" fetchpriority="high">
+</section>
 
-      body {
-        margin: 0;
-        min-width: 320px;
-        background: #f7f8fb;
-      }
+<section class="proof" aria-label="Research at a glance"><p class="wrap"><strong>Four peer-reviewed papers</strong> on AI security, one with <strong>IEEE artifact badges</strong>. <strong>Three manuscripts</strong> under review, from tests of <strong>more than 245,000</strong> language model responses.</p></section>
 
-      .dark body {
-        background: #0f172a;
-      }
+<section id="sprout" class="wrap block">
+  <h2>SPROUT-GNN: a model with its defence built in</h2>
+  <p class="lede">Attackers can hide a trigger in the data an AI model learns from. SPROUT-GNN is designed to resist that, for data where everything is connected.</p>
+  <figure class="explain">
+    <a class="shot" href="images/attack.png"><img src="images/attack.png" width="1657" height="1054" loading="lazy" alt="Diagram: red trigger nodes are attached to a training graph. Without a defence the model gives the attacker's chosen answer. With a defence it gives the correct one."></a>
+    <figcaption><h3>How a hidden attack works</h3>
+      <p>The attacker adds a small pattern (red) to the training data. The model learns it and still looks normal in everyday tests.</p>
+      <p>When the pattern appears later, an undefended model gives the answer the attacker chose.</p>
+      <p class="src">Figure 1 from the <a href="https://caiac.pubpub.org/pub/s0xf3xtc">SAGNN+CS paper</a>, Dhali and Dividino 2025, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></figcaption>
+  </figure>
 
-      ::selection {
-        background: rgba(15, 118, 110, 0.22);
-      }
+  <figure class="chart" aria-labelledby="ct">
+    <figcaption><h3 id="ct">The same five attacks, on a standard model and on SPROUT-GNN</h3>
+      <ul class="legend"><li><i class="a"></i>Standard model (GCN)</li><li><i class="b"></i>SPROUT-GNN</li><li>How often each attack succeeds. Lower is better.</li></ul></figcaption>
+    <div class="rows" id="rows"></div>
+    <div class="axis" aria-hidden="true"><span></span><div><span>0%</span><span>50%</span><span>100%</span></div></div>
+    <details><summary>View as a table</summary><table>
+      <thead><tr><th scope="col">Attack</th><th scope="col">GCN attack success</th><th scope="col">SPROUT attack success</th><th scope="col">GCN accuracy</th><th scope="col">SPROUT accuracy</th></tr></thead><tbody id="tbody"></tbody></table></details>
+    <p class="src">Cora dataset. SPROUT-GNN’s accuracy on clean data stayed at 87–88%.</p>
+  </figure>
 
-      .mesh-bg {
-        background-image:
-          linear-gradient(rgba(15, 118, 110, 0.08) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(15, 118, 110, 0.08) 1px, transparent 1px);
-        background-size: 44px 44px;
-      }
+  <div class="story">
+    <div><h3>The problem</h3><p>Defences are usually added around a finished model. In our earlier tests, the only one that stopped every attack also cut accuracy roughly in half.</p></div>
+    <div><h3>The idea</h3><p>Look at the data in three ways. One keeps each point’s full surroundings. The others leave out points that don’t resemble their neighbours or sit far from their group.</p></div>
+    <div><h3>The limits</h3><p>One attack still worked 20% of the time on Cora, and some other higher-order models resisted attacks about as well. Larger real-world data is the next step.</p></div>
+  </div>
+  <div class="cite"><p><strong>Intrinsic Defenses Against Backdoor Attacks in High-Order Graph Neural Networks via Semantic and Outlier-Guided Subgraph Policies.</strong> IEEE CASCON 2025, with Renata Dividino.</p>
+  <p class="links"><a href="https://ieeexplore.ieee.org/document/11344133">Paper</a><a href="https://github.com/AbhiJeet70/SPROUT_GNN">Code</a><a href="https://doi.org/10.5281/zenodo.17095064">Archived artifact</a></p></div>
+</section>
 
-      .dark .mesh-bg {
-        background-image:
-          linear-gradient(rgba(45, 212, 191, 0.08) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(45, 212, 191, 0.08) 1px, transparent 1px);
-      }
+<section id="papers" class="deep"><div class="wrap block">
+    <h2>The three papers that led there</h2>
+    <p class="lede">All written with Renata Dividino at Brock University, all with public code.</p>
+    <article class="paper">
+      <div><h3>SAGNN+CS: A Resilient Graph Neural Network Framework Against Backdoor Threats</h3><p class="meta">Canadian AI 2025</p><p>The first model I designed with a defence inside it. It gives more weight to neighbours that are alike, so a planted connection has less influence.</p><p class="links"><a href="https://caiac.pubpub.org/pub/s0xf3xtc">Paper</a><a href="https://github.com/AbhiJeet70/SAGNN_CS__A_Resilient_Graph_Neural_Network_Framework_Against_Backdoor_Threats">Code</a></p></div>
+      <div class="found"><h4>What we found</h4><ul><li>Attack success on Cora was 0–10%, against 90–100% on standard models.</li><li>It stayed at 5% or less on CiteSeer and PubMed.</li><li>On CiteSeer, the original SAGNN was still more accurate.</li></ul></div><figure class="wide"><a class="shot" href="images/sagnn-cs.png"><img src="images/sagnn-cs.png" width="1727" height="987" loading="lazy" alt="SAGNN+CS design: three filtered views of the input graph are processed separately, then combined with the original features to make a prediction."></a><figcaption class="src">Figure 2 from the <a href="https://caiac.pubpub.org/pub/s0xf3xtc">SAGNN+CS paper</a>, Dhali and Dividino 2025, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+    </article>
+    <article class="paper">
+      <div><h3>How Robust Are Higher-Order Graph Neural Networks to Backdoor Attacks?</h3><p class="meta">Canadian AI 2025</p><p>A benchmark that asked whether some model designs resist attacks on their own, with no added defence.</p><p class="links"><a href="https://caiac.pubpub.org/pub/nvckf4bi">Paper</a><a href="https://github.com/AbhiJeet70/How-Robust-Are-Higher-Order-Graph-Neural-Networks-to-Backdoor-Attacks">Code</a></p></div>
+      <div class="found"><h4>What we found</h4><ul><li>Six models, five attacks, three datasets, averaged over three runs.</li><li>On Cora, attacks on higher-order models succeeded 0–20% of the time, against 70–97% on standard ones.</li><li>One family, ESAN, was still vulnerable on PubMed.</li></ul></div>
+    </article>
+    <article class="paper">
+      <div><h3>The Power of Many: Investigating Defense Mechanisms for Resilient Graph Neural Networks</h3><p class="meta">IEEE Big Data Workshop 2024</p><p>A test of existing defences, and the reason I started building defences into the model itself.</p><p class="links"><a href="https://ieeexplore.ieee.org/document/10825720">Paper</a><a href="https://github.com/AbhiJeet70/The-Power-of-Many-Investigating-Defense-Mechanisms-for-Resilient-Graph-Neural-Networks">Code</a></p></div>
+      <div class="found"><h4>What we found</h4><ul><li>One defence stopped every attack on all three standard models.</li><li>It also cut their accuracy roughly in half.</li><li>No option we tested was both safe and accurate.</li></ul></div><figure class="wide"><table class="trade"><thead><tr><th scope="col">Defence</th><th scope="col">Attack success<br><span>lower is better</span></th><th scope="col">Accuracy<br><span>higher is better</span></th></tr></thead><tbody><tr><th scope="row">No defence</th><td><span class="cell"><i style="width:67.2%"></i>96%</span></td><td><span class="cell"><i style="width:61.5%"></i>88%</span></td></tr><tr><th scope="row">Outlier detection</th><td><span class="cell"><i style="width:63.0%"></i>90%</span></td><td><span class="cell"><i style="width:55.1%"></i>79%</span></td></tr><tr><th scope="row">Prune</th><td><span class="cell"><i style="width:61.6%"></i>88%</span></td><td><span class="cell"><i style="width:56.6%"></i>81%</span></td></tr><tr><th scope="row">Prune + label discard</th><td><span class="cell"><i style="width:0.0%"></i>0%</span></td><td><span class="cell"><i style="width:31.4%"></i>45%</span></td></tr></tbody></table><figcaption class="src">GCN model on the Cora dataset, averaged over five attacks. Calculated from Table I of the paper.</figcaption></figure>
+    </article>
+</div></section>
 
-      .role-marquee {
-        animation: floatText 16s linear infinite;
-      }
+<section id="current" class="wrap block now">
+  <h2>Now: can we trust what language models decide?</h2>
+  <div><p>I study fairness and decision reliability in large language models, by giving many models the same tasks and comparing how they respond.</p><p>I’ll share the findings here once the three manuscripts are published.</p></div>
+</section>
 
-      @keyframes floatText {
-        from {
-          transform: translateX(0);
-        }
-        to {
-          transform: translateX(-50%);
-        }
-      }
+<section id="bring" class="wrap block">
+  <h2>What this brings to a product team</h2>
+  <div class="bring">
+    <article><h3>I test how a system breaks</h3><p>Standard models that looked accurate were often compromised more than 90% of the time. I look for the weakness a good score hides.</p></article>
+    <article><h3>I check what a fix costs</h3><p>A defence that halves accuracy isn’t a solution. I measure both sides before I recommend one.</p></article>
+    <article><h3>I make results repeatable</h3><p>My evaluation runs recover from failures and catch missing or duplicate results, and my research code is public.</p></article>
+  </div>
+</section>
 
-      section,
-      footer {
-        scroll-margin-top: 82px;
-      }
+<section id="experience" class="deep"><div class="wrap block">
+  <h2>Experience</h2>
+  <article class="job"><div><h3>Mitacs Accelerate Research Intern</h3><p class="meta">Interconnect Dynamics and Brock University<br>Jun 2026 – present</p></div><div><p>I’m building a web application that pulls bills of materials out of engineering documents. I define requirements with the company, build the APIs, and deploy it on Google Cloud GPUs.</p><p>Extraction accuracy was <strong>95–99%</strong> on the documents tested, checked against supplier inventory.</p><p class="tools">Python, FastAPI, Docker, Google Cloud</p></div></article>
+  <article class="job"><div><h3>Research Assistant</h3><p class="meta">Brock University<br>Sep 2023 – present</p></div><div><p>I build the pipelines behind the research on this page, from training and attacking graph models to testing language models at scale.</p><p class="tools">Python, PyTorch, PyTorch Geometric, Azure OpenAI, OpenRouter, Slurm</p></div></article>
+  <article class="job"><div><h3>Teaching Assistant and Lab Demonstrator</h3><p class="meta">Brock University<br>Sep 2023 – present</p></div><div><p>I lead labs in programming, web development and engineering simulation, and have mentored or assessed more than 100 students.</p></div></article>
+  <article class="job"><div><h3>Secretary, Graduate Math and Science Students</h3><p class="meta">Brock University<br>2024 – 2025</p></div><div><p>I organized a graduate research conference for more than 50 participants.</p></div></article>
+</div></section>
 
-      @keyframes fadeUp {
-        from {
-          opacity: 0;
-          transform: translateY(10px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
+<section id="about" class="wrap block about">
+  <div><h2>About</h2>
+    <p>My MSc was about attacks on graph neural networks and how to defend against them. Now I study language models, and I’m helping turn AI document extraction into a working application.</p>
+    <p>Next, I want to bring that testing mindset to teams building AI products, including AI agents, where a hidden failure can turn into a wrong action.</p></div>
+  <dl>
+    <dt>Education</dt>
+    <dd>MSc Computer Science, Brock University, 2025. Average 95%. <a href="https://hdl.handle.net/10464/19694">Read the thesis</a></dd>
+    <dd>BSc Computer Science and Engineering, Chittagong University of Engineering and Technology, 2022</dd>
+    <dt>Awards</dt>
+    <dd>IEEE artifact badges, CASCON 2025</dd>
+    <dd>Provost Research Award and Brock International Fellowship, Brock University</dd>
+    <dt>Skills</dt>
+    <dd>Python, PyTorch, FastAPI, SQL, JavaScript, Java, C++, Docker, Google Cloud, Linux, Slurm, Git</dd>
+  </dl>
+</section>
+</main>
 
-      @media (prefers-reduced-motion: reduce) {
-        *,
-        *::before,
-        *::after {
-          animation-duration: 1ms !important;
-          transition-duration: 1ms !important;
-          scroll-behavior: auto !important;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script src="src/data/portfolio-data.js"></script>
-    <script type="text/babel" data-presets="react" src="src/main.jsx"></script>
-  </body>
+<footer id="contact" class="foot"><div class="wrap">
+  <h2>Building AI that has to hold up? Let’s talk.</h2>
+  <a class="mail" href="mailto:abhi041096@gmail.com">abhi041096@gmail.com</a>
+  <p class="links"><a href="https://www.linkedin.com/in/abhijeet-dhali">LinkedIn</a><a href="https://github.com/AbhiJeet70">GitHub</a><a href="https://scholar.google.ca/citations?user=NV-Km9cAAAAJ&amp;hl=en">Google Scholar</a></p>
+</div></footer>
+
+<script>
+// Cora results from the SPROUT_GNN README: [attack, GCN success, SPROUT success, GCN accuracy, SPROUT accuracy]
+const data = [["SBA-Samp",96.67,0,87.00,87.80],["SBA-Gen",96.67,0,86.44,87.62],["GTA",70,20,86.14,88.35],["UGBA",96.67,10,85.95,86.88],["DPGBA",96.67,0,85.89,87.43]];
+const pct = n => Math.round(n) + "%";
+const rows = document.getElementById("rows");
+rows.innerHTML = data.map(([n,g,s,ga,sa]) => `<div class="row" style="--g:${g}%" tabindex="0" role="img" aria-label="${n}: succeeds ${pct(g)} on GCN, ${pct(s)} on SPROUT-GNN"><span>${n}</span><div class="track"><i class="line" style="left:${s}%;width:${g-s}%"></i><i class="dot a" style="left:${g}%"></i><i class="dot b" style="left:${s}%"></i><em style="left:${g}%">${pct(g)}</em><em class="s" style="left:${s}%">${pct(s)}</em></div><div class="tip" aria-hidden="true">Clean accuracy: GCN ${ga.toFixed(1)}%, SPROUT ${sa.toFixed(1)}%</div></div>`).join("");
+document.getElementById("tbody").innerHTML = data.map(([n,...v]) => `<tr><th scope="row">${n}</th>${v.map(x=>`<td>${x.toFixed(1)}%</td>`).join("")}</tr>`).join("");
+// Each SPROUT dot starts at the standard model's result, then moves to its own
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  rows.classList.add("wait");
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { rows.classList.remove("wait"); o.disconnect(); } }, { threshold: .35 }).observe(rows);
+}
+</script>
+</body>
 </html>
