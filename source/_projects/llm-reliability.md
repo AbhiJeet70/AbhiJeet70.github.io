@@ -8,7 +8,7 @@ category: research
 permalink: /projects/llm-reliability/
 ---
 
-I do this work in the [THREADS Lab](https://threadslab.org/) at Brock University with Prof. Naser Ezzati-Jivan.
+I do this work in the [THREADS Lab](https://threadslab.org/) at Brock University with [Prof. Naser Ezzati-Jivan](https://threadslab.org/tabs/bio/).
 
 I give many language models the same tasks and compare how they respond, to study how fair and how reliable their decisions are.
 

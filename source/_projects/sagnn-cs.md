@@ -8,6 +8,8 @@ category: research
 permalink: /projects/sagnn-cs/
 ---
 
+Supervised by [Prof. Renata Dividino](https://sites.google.com/view/renatadividino/home), Brock University.
+
 SAGNN+CS gives more weight to neighbours that are alike, so a planted connection has less influence on the answer.
 
 <div class="row justify-content-sm-center">

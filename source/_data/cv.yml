@@ -17,7 +17,7 @@ cv:
         position: Mitacs Accelerate Research Intern
         location: St. Catharines, Ontario
         date: 2026-12
-        summary: Completed December 2026. Supervised by Prof. Naser Ezzati-Jivan, [THREADS Lab](https://threadslab.org/).
+        summary: Completed December 2026 with [Interconnect Dynamics](https://i-interconnect.com/). Supervised by [Prof. Naser Ezzati-Jivan](https://threadslab.org/tabs/bio/), [THREADS Lab](https://threadslab.org/).
         highlights:
           - Defined and documented requirements for a web application that extracts bills of materials from engineering documents.
           - Built REST APIs with Python and FastAPI, and deployed the application in Docker on Google Cloud GPUs.

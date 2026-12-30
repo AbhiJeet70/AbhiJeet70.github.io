@@ -8,6 +8,8 @@ category: research
 permalink: /projects/sprout-gnn/
 ---
 
+Supervised by [Prof. Renata Dividino](https://sites.google.com/view/renatadividino/home), Brock University.
+
 #### The problem
 
 An attacker can plant a small pattern in the data an AI model learns from. The model still looks normal in everyday tests. When the pattern appears later, it gives the answer the attacker chose.

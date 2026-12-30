@@ -8,6 +8,8 @@ category: research
 permalink: /projects/defence-trade-offs/
 ---
 
+Supervised by [Prof. Renata Dividino](https://sites.google.com/view/renatadividino/home), Brock University.
+
 We tested existing defences on three standard graph models, three datasets and five attacks. One defence, pruning with label discard, stopped every attack. It also cut accuracy roughly in half.
 
 <div class="row justify-content-sm-center">
