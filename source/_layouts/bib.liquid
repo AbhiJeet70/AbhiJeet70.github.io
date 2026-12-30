@@ -101,10 +101,10 @@
           {%- if forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {% endif %}
         {%- if author_is_self -%}
-          <em>
+          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"><strong style="color: inherit">
             {{- author.first }}
             {{ author_last_html -}}
-          </em>
+          </strong></a>
         {%- else -%}
           {%- if coauthor_url -%}
             <a href="{{ coauthor_url }}">
