@@ -31,4 +31,4 @@ GCN model on the Cora dataset, averaged over five attacks. Calculated from Table
 
 No option we tested was both safe and accurate. That's why I started building defences into the model itself, first in [SAGNN+CS](/projects/sagnn-cs/) and then in [SPROUT-GNN](/projects/sprout-gnn/).
 
-[Paper](https://ieeexplore.ieee.org/document/10825720) · [Code](https://github.com/AbhiJeet70/The-Power-of-Many-Investigating-Defense-Mechanisms-for-Resilient-Graph-Neural-Networks)
+[Paper](https://ieeexplore.ieee.org/document/10825720) · [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10825720) · [Code](https://github.com/AbhiJeet70/The-Power-of-Many-Investigating-Defense-Mechanisms-for-Resilient-Graph-Neural-Networks)

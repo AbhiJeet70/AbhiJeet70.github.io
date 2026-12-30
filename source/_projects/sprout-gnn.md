@@ -49,6 +49,6 @@ Attack success on the Cora dataset. Lower is better. SPROUT-GNN's accuracy on cl
 - Some other higher-order models resisted attacks about as well.
 - It was tested on three research datasets. Larger real-world data is the next step.
 
-The research artifact carries IEEE artifact badges from CASCON 2025.
+The research artifact was awarded [both IEEE artifact badges](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/2dvK7wDGuaY/pdf) at CASCON 2025: Open Research Object and Research Object Reviewed.
 
-[Paper](https://ieeexplore.ieee.org/abstract/document/11344133) · [PDF](https://github.com/AbhiJeet70/SPROUT_GNN/blob/main/SPROUT-GNN.pdf) · [Code](https://github.com/AbhiJeet70/SPROUT_GNN) · [Archived artifact](https://doi.org/10.5281/zenodo.17095064)
+[Paper](https://ieeexplore.ieee.org/abstract/document/11344133) · [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11344133) · [Code](https://github.com/AbhiJeet70/SPROUT_GNN) · [Archived artifact](https://doi.org/10.5281/zenodo.17095064)

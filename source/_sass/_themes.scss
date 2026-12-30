@@ -229,3 +229,8 @@ figure img[data-zoomable] {
   object-fit: contain;
   padding: 0.5rem;
 }
+
+.publications ol.bibliography li .links a.award-link {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}

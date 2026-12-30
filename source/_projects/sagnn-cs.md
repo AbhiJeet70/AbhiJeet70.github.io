@@ -25,4 +25,4 @@ Figure 2 from the [SAGNN+CS paper](https://caiac.pubpub.org/pub/s0xf3xtc), Dhali
 - It stayed at 5% or less on CiteSeer and PubMed.
 - On CiteSeer, the original SAGNN was still more accurate.
 
-[Paper](https://caiac.pubpub.org/pub/s0xf3xtc) · [Code](https://github.com/AbhiJeet70/SAGNN_CS__A_Resilient_Graph_Neural_Network_Framework_Against_Backdoor_Threats)
+[Paper](https://caiac.pubpub.org/pub/s0xf3xtc) · [PDF](/assets/pdf/sagnn-cs-2025.pdf) · [Code](https://github.com/AbhiJeet70/SAGNN_CS__A_Resilient_Graph_Neural_Network_Framework_Against_Backdoor_Threats)

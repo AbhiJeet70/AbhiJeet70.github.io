@@ -69,7 +69,8 @@ cv:
           - Organized a graduate research conference for more than 50 participants.
 
     Awards:
-      - title: IEEE artifact badges
+      - title: IEEE Open Research Object and Research Object Reviewed badges
+        url: https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/2dvK7wDGuaY/pdf
         date: 2025
         awarder: IEEE CASCON 2025
         summary: Research artifact for SPROUT-GNN.

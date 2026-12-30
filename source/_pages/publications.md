@@ -18,3 +18,6 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+PDFs of the two IEEE papers open on IEEE Xplore and may need a subscription. The two Canadian AI papers are open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+{: .caption}
