@@ -216,3 +216,16 @@ html[data-theme-setting="light"] {
 .cv ul.list-group > li.list-group-item {
   list-style: none;
 }
+
+/* Diagrams are drawn for a white background, also in dark mode */
+.projects .card-img-top,
+.publications .preview,
+figure img[data-zoomable] {
+  background: #fff;
+}
+
+.projects .card-img-top {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  padding: 0.5rem;
+}

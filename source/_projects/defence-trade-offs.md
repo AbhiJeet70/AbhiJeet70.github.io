@@ -2,13 +2,22 @@
 layout: page
 title: What a defence costs
 description: Testing whether existing defences are both safe and accurate
-img: assets/img/covers/tradeoff.svg
+img: assets/img/pruning.png
 importance: 3
 category: research
 permalink: /projects/defence-trade-offs/
 ---
 
 We tested existing defences on three standard graph models, three datasets and five attacks. One defence, pruning with label discard, stopped every attack. It also cut accuracy roughly in half.
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/pruning.png" alt="Prune removes edges between dissimilar nodes. Prune plus label discard also discards the labels of the nodes those edges linked." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+How pruning removes a planted trigger. Figure 2 from the [IEEE Big Data 2024 paper](https://ieeexplore.ieee.org/document/10825720), Dhali and Dividino, © 2024 IEEE.
+{: .caption}
 
 | Defence | Attack success (lower is better) | Accuracy (higher is better) |
 | :------ | :------------------------------: | :-------------------------: |

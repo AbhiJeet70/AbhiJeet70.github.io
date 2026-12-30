@@ -2,7 +2,7 @@
 layout: page
 title: SPROUT-GNN
 description: A graph model with its defence against hidden attacks built in
-img: assets/img/covers/sprout.svg
+img: assets/img/sprout_architecture.png
 importance: 1
 category: research
 permalink: /projects/sprout-gnn/
@@ -27,6 +27,15 @@ Defences are usually added around a finished model. In our [earlier tests](/proj
 
 Build the defence into the model. SPROUT-GNN looks at the data in three ways. One keeps each point's full surroundings. The other two leave out points that don't resemble their neighbours or sit far from their group, where planted triggers tend to show up.
 
+<div class="row justify-content-sm-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/sprout_architecture.png" alt="SPROUT-GNN design: three views of the input graph, the full surroundings, one without far-off nodes and one without edges between dissimilar nodes, are processed separately and combined." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+SPROUT-GNN architecture. Figure 3 from the [CASCON 2025 paper](https://ieeexplore.ieee.org/abstract/document/11344133), Dhali and Dividino, © 2025 IEEE.
+{: .caption}
+
 #### The result
 
 {% include sprout_chart.liquid %}
@@ -42,4 +51,4 @@ Attack success on the Cora dataset. Lower is better. SPROUT-GNN's accuracy on cl
 
 The research artifact carries IEEE artifact badges from CASCON 2025.
 
-[Paper](https://ieeexplore.ieee.org/document/11344133) · [Code](https://github.com/AbhiJeet70/SPROUT_GNN) · [Archived artifact](https://doi.org/10.5281/zenodo.17095064)
+[Paper](https://ieeexplore.ieee.org/abstract/document/11344133) · [PDF](https://github.com/AbhiJeet70/SPROUT_GNN/blob/main/SPROUT-GNN.pdf) · [Code](https://github.com/AbhiJeet70/SPROUT_GNN) · [Archived artifact](https://doi.org/10.5281/zenodo.17095064)
