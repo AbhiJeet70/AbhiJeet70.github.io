@@ -1,0 +1,56 @@
+---
+layout: page
+title: PartsScribe
+description: An AI agent that reads parts lists and double-checks the doubtful rows
+img: assets/img/covers/partsscribe.svg
+importance: 1
+category: applied
+permalink: /projects/partsscribe/
+---
+
+Upload a page from an equipment manual and get its parts list as a table. An AI agent looks again at the rows that seem wrong, and leaves the unclear ones to you.
+
+**[Open a finished example](https://partsscribe.vercel.app/scan?example=1)** · **[Try the live app](https://partsscribe.vercel.app)** · **[View the code](https://github.com/AbhiJeet70/PartsScribe)**
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-12 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/partsscribe.webp" alt="PartsScribe with a page of engine mounting brackets on the left and the parts list read from it on the right." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+Sample page from [Enginuity Bench](https://doi.org/10.57967/hf/8702), Kumar et al. 2026, [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+{: .caption}
+
+#### The problem
+
+AI is quick at copying a parts list, but one wrong character orders the wrong part. The mistake is easy to miss, because a wrong part number looks just like a right one.
+
+#### What I found
+
+I tested against a public benchmark. Before trusting its answer key, I compared it with the printed pages. **78 of the 944 part numbers I checked did not match the page.** An AI had written the answers, so a model that read the page correctly could be marked wrong.
+
+I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/main/results/key-fixes.json), and I score with both versions of the key.
+
+#### How it works
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-9 mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/covers/partsscribe.svg" alt="A manual page goes to the AI, which reads every row. Plain rules check the rows. An agent looks again at flagged rows and sends them back to the rules. A person reviews the result." class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+
+- **Plain rules** flag blanks, skipped item numbers, repeated rows, and letters that may be digits.
+- **The agent** must zoom in before it changes or confirms a row. It can only change flagged rows, and it stops after three turns.
+- **You** see the old value, the new value and the reason for every change.
+
+You can also ask about 21,000 parts in four public truck manuals. Answers come only from the manual pages, and part numbers are checked against them. Other AI apps can search the same pages through the Model Context Protocol (MCP), with read-only tools and a daily limit.
+
+#### The limits
+
+- I don't know yet if the agent beats one simple AI call. The simple call got all 53 practice rows right. My first version got 47, because the app cut off a table. I changed how it reads the page, and a test on 52 new tables will show if that helped.
+- The rules can't notice a wrong value that looks normal, so important values still need a person.
+- Manual search put the right page in its top five for 40 of 50 questions when the truck was chosen. I used the same questions to pick the search method, so new ones may do a little worse.
+
+**Tools:** TypeScript, Next.js, LangGraph, LangChain, Hugging Face, Upstash Vector, Postgres, Python
+
+This is my own project. It uses only public manuals, and no code or documents from my internship.

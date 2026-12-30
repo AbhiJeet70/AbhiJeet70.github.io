@@ -3,7 +3,7 @@ layout: page
 title: Reading engineering documents with AI
 description: A web application that extracts bills of materials
 img: assets/img/covers/documents.svg
-importance: 1
+importance: 2
 category: applied
 permalink: /projects/document-extraction/
 ---
