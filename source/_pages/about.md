@@ -6,7 +6,7 @@ subtitle: AI security and reliability researcher, moving into AI development
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: headshot-grey.jpg
   image_alt: Portrait of Abhijeet Dhali
   image_circular: false
   more_info: >
