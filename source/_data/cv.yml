@@ -1,0 +1,87 @@
+cv:
+  name: Abhijeet Dhali
+  label: AI security and reliability researcher
+  email: abhi041096@gmail.com
+  location: Ontario, Canada
+  summary: AI researcher with four peer-reviewed papers on model security, now studying the reliability of large language models and looking for an industry role in AI development.
+
+  social_networks:
+    - network: GitHub
+      username: AbhiJeet70
+    - network: LinkedIn
+      username: abhijeet-dhali
+
+  sections:
+    Experience:
+      - company: Interconnect Dynamics and Brock University
+        position: Mitacs Accelerate Research Intern
+        location: Ontario, Canada
+        start_date: 2026-06
+        highlights:
+          - Define and document requirements for a web application that extracts bills of materials from engineering documents.
+          - Build REST APIs with Python and FastAPI, and deploy the application in Docker on Google Cloud GPUs.
+          - Compared open-weight and commercial AI models. Extraction accuracy was 95–99% on the documents tested, checked against supplier inventory.
+
+      - company: Department of Computer Science, Brock University
+        position: Research Assistant
+        location: St. Catharines, Ontario
+        start_date: 2023-09
+        highlights:
+          - Built Python workflows to evaluate fairness and reliability in large language models across 245,000+ responses.
+          - Built training and evaluation pipelines for graph neural networks, wrote four peer-reviewed papers and published the code.
+          - Automated checks for missing and duplicate responses, with retries and checkpoints so experiments can resume.
+
+      - company: Brock University
+        position: Teaching Assistant, Lab Demonstrator and Marker/Grader
+        location: St. Catharines, Ontario
+        start_date: 2023-09
+        highlights:
+          - Lead labs in programming, web development and engineering simulation.
+          - Mentored and assessed more than 100 students.
+
+    Education:
+      - institution: Brock University
+        location: St. Catharines, Ontario
+        url: https://hdl.handle.net/10464/19694
+        area: Computer Science
+        studyType: MSc
+        start_date: 2023
+        end_date: 2025
+        highlights:
+          - Average 95%.
+          - "Thesis: Enhancing Robustness of Graph Neural Networks Against Evasive Backdoor Attacks. Supervised by Prof. Renata Queiroz Dividino."
+
+      - institution: Chittagong University of Engineering and Technology
+        location: Bangladesh
+        area: Computer Science and Engineering
+        studyType: BSc
+        start_date: 2016
+        end_date: 2022
+        highlights:
+          - "Final year project: a GPS-guided autonomous drone for delivery."
+
+    Volunteer:
+      - company: Graduate Math and Science Students, Brock University
+        position: Secretary
+        start_date: 2024
+        end_date: 2025
+        highlights:
+          - Organized a graduate research conference for more than 50 participants.
+
+    Awards:
+      - title: IEEE artifact badges
+        date: 2025
+        awarder: IEEE CASCON 2025
+        summary: Research artifact for SPROUT-GNN.
+      - title: Provost Research Award
+        awarder: Brock University
+      - title: Brock International Fellowship
+        awarder: Brock University
+
+    Skills:
+      - name: AI and data
+        keywords: [PyTorch, PyTorch Geometric, Azure OpenAI, OpenRouter, pandas, NumPy, NetworkX]
+      - name: Building software
+        keywords: [Python, FastAPI, REST APIs, SQL, JavaScript, Java, C++]
+      - name: Running it
+        keywords: [Docker, Google Cloud, Linux, Slurm, Git, Automated testing]
