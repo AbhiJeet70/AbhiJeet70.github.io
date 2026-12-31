@@ -43,7 +43,7 @@ I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/mai
 - **The agent** must zoom in before it changes or confirms a row. It can only change flagged rows, and it stops after three turns.
 - **You** see the old value, the new value and the reason for every change.
 
-The agent runs on LangGraph and LangChain, and reaches free AI models through OpenRouter.
+Free AI models do the reading, and the agent uses the same ones: Google's Gemma 4 first, then Particle 1 and NVIDIA's Nemotron if it's busy. They are reached through OpenRouter, and the agent runs on LangGraph and LangChain.
 
 You can also ask about 21,000 parts in four public truck manuals. Search uses a Hugging Face model and Upstash Vector. Answers come only from the manual pages, and part numbers are checked against them. Other AI apps can search the same pages through a Model Context Protocol (MCP) server, with read-only tools and a daily limit.
 
