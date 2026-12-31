@@ -4,7 +4,7 @@ title: What a defence costs
 description: Testing whether existing defences are both safe and accurate
 img: assets/img/pruning.png
 importance: 3
-category: research
+category: published research
 permalink: /projects/defence-trade-offs/
 ---
 

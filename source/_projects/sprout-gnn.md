@@ -4,7 +4,7 @@ title: SPROUT-GNN
 description: A graph model with its defence against hidden attacks built in
 img: assets/img/sprout_architecture.png
 importance: 1
-category: research
+category: published research
 permalink: /projects/sprout-gnn/
 ---
 

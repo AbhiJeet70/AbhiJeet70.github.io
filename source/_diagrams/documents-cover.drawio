@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="documents-cover" name="Card picture">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="640" pageHeight="360" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="bg" value="" style="strokeColor=none;fillColor=#ffffff;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="0" y="0" width="640" height="360" as="geometry"/></mxCell>
+        <mxCell id="doc" value="Engineering&#10;document" style="shape=document;whiteSpace=wrap;size=0.14;strokeWidth=2;fillColor=#ffffff;strokeColor=#5b6b7b;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="14" y="56" width="176" height="116" as="geometry"/></mxCell>
+        <mxCell id="app" value="Web app" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#dcebf8;strokeColor=#2167ae;verticalAlign=top;spacingTop=8;fontStyle=1;arcSize=6;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="240" y="40" width="160" height="148" as="geometry"/></mxCell>
+        <mxCell id="a1" value="AI model" style="rounded=1;arcSize=20;whiteSpace=wrap;strokeColor=#2167ae;fillColor=#ffffff;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="253" y="98" width="134" height="74" as="geometry"/></mxCell>
+        <mxCell id="bom" value="Bill of&#10;materials" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#d9f2e4;strokeColor=#1d7a4d;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="450" y="62" width="176" height="104" as="geometry"/></mxCell>
+        <mxCell id="chk" value="Check against&#10;inventory" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#f1f3f5;strokeColor=#5b6b7b;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="428" y="226" width="198" height="100" as="geometry"/></mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;strokeWidth=3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="doc" target="app"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;strokeWidth=3;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="app" target="bom"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;strokeWidth=3;exitX=0.5;exitY=1;entryX=0.5556;entryY=0;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="bom" target="chk"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

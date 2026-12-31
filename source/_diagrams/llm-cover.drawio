@@ -1,0 +1,20 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="llm-cover" name="Card picture">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="640" pageHeight="360" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="bg" value="" style="strokeColor=none;fillColor=#ffffff;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="0" y="0" width="640" height="360" as="geometry"/></mxCell>
+        <mxCell id="tasks" value="Same&#10;tasks" style="shape=document;whiteSpace=wrap;size=0.14;strokeWidth=2;fillColor=#ffffff;strokeColor=#5b6b7b;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="14" y="120" width="126" height="116" as="geometry"/></mxCell>
+        <mxCell id="models" value="AI models" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#dcebf8;strokeColor=#2167ae;verticalAlign=top;spacingTop=8;fontStyle=1;arcSize=6;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="196" y="50" width="206" height="260" as="geometry"/></mxCell>
+        <mxCell id="m1" value="Commercial" style="rounded=1;arcSize=20;strokeColor=#2167ae;fillColor=#ffffff;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="210" y="110" width="178" height="80" as="geometry"/></mxCell>
+        <mxCell id="m2" value="Open-weight" style="rounded=1;arcSize=20;strokeColor=#2167ae;fillColor=#ffffff;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="210" y="210" width="178" height="80" as="geometry"/></mxCell>
+        <mxCell id="cmp" value="Compare" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#fff4d6;strokeColor=#b7791f;verticalAlign=top;spacingTop=8;fontStyle=1;arcSize=6;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="458" y="50" width="168" height="260" as="geometry"/></mxCell>
+        <mxCell id="q1" value="Fair?" style="rounded=1;arcSize=20;strokeColor=#b7791f;fillColor=#ffffff;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="472" y="110" width="140" height="80" as="geometry"/></mxCell>
+        <mxCell id="q2" value="Reliable?" style="rounded=1;arcSize=20;strokeColor=#b7791f;fillColor=#ffffff;fontSize=26;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="472" y="210" width="140" height="80" as="geometry"/></mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;strokeWidth=3;exitX=1;exitY=0.5;entryX=0;entryY=0.4923;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="tasks" target="models"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;strokeWidth=3;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="models" target="cmp"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

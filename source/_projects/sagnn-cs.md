@@ -4,7 +4,7 @@ title: SAGNN+CS
 description: The first model I designed with a defence inside it
 img: assets/img/sagnn_cs.png
 importance: 2
-category: research
+category: published research
 permalink: /projects/sagnn-cs/
 ---
 

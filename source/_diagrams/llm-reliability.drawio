@@ -1,0 +1,24 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="llm-reliability" name="How the language model study works">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="700" pageHeight="430" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="tasks" value="Same tasks&#10;for every model" style="shape=document;whiteSpace=wrap;size=0.14;strokeWidth=2;fillColor=#ffffff;strokeColor=#5b6b7b;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="10" y="100" width="160" height="100" as="geometry"/></mxCell>
+        <mxCell id="models" value="AI models" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#dcebf8;strokeColor=#2167ae;verticalAlign=top;spacingTop=8;fontStyle=1;arcSize=6;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="235" y="60" width="190" height="170" as="geometry"/></mxCell>
+        <mxCell id="m1" value="Commercial" style="rounded=1;arcSize=20;strokeColor=#2167ae;fillColor=#ffffff;fontSize=18;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="250" y="103" width="160" height="50" as="geometry"/></mxCell>
+        <mxCell id="m2" value="Open-weight" style="rounded=1;arcSize=20;strokeColor=#2167ae;fillColor=#ffffff;fontSize=18;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="250" y="165" width="160" height="50" as="geometry"/></mxCell>
+        <mxCell id="check" value="Check for&#10;missing and&#10;duplicate answers" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#f1f3f5;strokeColor=#5b6b7b;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="495" y="90" width="195" height="110" as="geometry"/></mxCell>
+        <mxCell id="store" value="245,000+&#10;answers" style="shape=cylinder3;boundedLbl=1;size=14;whiteSpace=wrap;strokeWidth=2;fillColor=#f1f3f5;strokeColor=#5b6b7b;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="512" y="285" width="160" height="125" as="geometry"/></mxCell>
+        <mxCell id="cmp" value="Compare the answers" style="rounded=1;arcSize=10;whiteSpace=wrap;strokeWidth=2;fillColor=#fff4d6;strokeColor=#b7791f;verticalAlign=top;spacingTop=8;fontStyle=1;arcSize=6;fontSize=20;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="10" y="285" width="415" height="125" as="geometry"/></mxCell>
+        <mxCell id="q1" value="Are they fair?" style="rounded=1;arcSize=20;strokeColor=#b7791f;fillColor=#ffffff;fontSize=18;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="25" y="335" width="187" height="55" as="geometry"/></mxCell>
+        <mxCell id="q2" value="Are they reliable?" style="rounded=1;arcSize=20;strokeColor=#b7791f;fillColor=#ffffff;fontSize=18;fontColor=#111111;fontFamily=Arial;" vertex="1" parent="1"><mxGeometry x="223" y="335" width="187" height="55" as="geometry"/></mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;exitX=1;exitY=0.45;entryX=0;entryY=0.5;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="tasks" target="models"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="models" target="check"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e3" value="Retry failures" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;rounded=1;exitX=0.5;exitY=0;entryX=0.5;entryY=0;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="check" target="models"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="592" y="22"/><mxPoint x="330" y="22"/></Array></mxGeometry></mxCell>
+        <mxCell id="e4" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="check" target="store"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#333333;fontSize=18;labelBackgroundColor=#ffffff;fontColor=#111111;fontFamily=Arial;" edge="1" parent="1" source="store" target="cmp"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

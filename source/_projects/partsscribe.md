@@ -2,9 +2,9 @@
 layout: page
 title: PartsScribe
 description: An AI agent that reads parts lists and double-checks the doubtful rows
-img: assets/img/covers/partsscribe.svg
+img: assets/img/covers/partsscribe.webp
 importance: 1
-category: applied
+category: research and development
 permalink: /projects/partsscribe/
 ---
 

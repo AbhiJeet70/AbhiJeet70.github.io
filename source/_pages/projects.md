@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research I have published, and work I am doing now.
+description: AI systems I build and test, and the research behind them.
 nav: true
 nav_order: 3
-display_categories: [research, applied]
+display_categories: [research and development, published research]
 horizontal: false
 ---
 
@@ -14,7 +14,7 @@ horizontal: false
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->
   {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
+  <a id="{{ category | slugify }}" href=".#{{ category | slugify }}">
     <h2 class="category">{{ category }}</h2>
   </a>
   {% assign categorized_projects = site.projects | where: "category", category %}

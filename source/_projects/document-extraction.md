@@ -2,9 +2,9 @@
 layout: page
 title: Reading engineering documents with AI
 description: A web application that extracts bills of materials
-img: assets/img/covers/documents.svg
-importance: 2
-category: applied
+img: assets/img/covers/documents.webp
+importance: 3
+category: research and development
 permalink: /projects/document-extraction/
 ---
 
