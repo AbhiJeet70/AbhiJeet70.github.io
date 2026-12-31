@@ -1,9 +1,9 @@
 cv:
   name: Abhijeet Dhali
-  label: AI security and reliability researcher
+  label: AI safety and governance researcher, moving into agentic AI development
   email: abhi041096@gmail.com
   location: Toronto, Ontario
-  summary: AI researcher with four peer-reviewed papers on model security, now studying the reliability of large language models and looking for an industry role in AI development.
+  summary: AI safety researcher with four peer-reviewed papers on model security. I now study AI governance and observability in large language models, and I'm looking for an industry role in agentic AI development.
 
   social_networks:
     - network: GitHub

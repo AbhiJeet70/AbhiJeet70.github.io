@@ -59,8 +59,13 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        {% if page.selected_projects %}
+          selected projects and publications
+        {% else %}
+          <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        {% endif %}
       </h2>
+      {% if page.selected_projects %}{% include selected_work.liquid %}{% endif %}
       {% include selected_papers.liquid %}
     {% endif %}
 

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Can we trust what language models decide?
-description: Fairness and decision reliability across 245,000+ model responses
+description: AI governance and observability research across 245,000+ model responses
 img: assets/img/covers/llm.webp
 importance: 2
 category: research and development
@@ -19,6 +19,8 @@ I give many language models the same tasks and compare how they respond, to stud
 </div>
 
 The evaluation pipeline runs commercial and open-weight models through one workflow. It checks for missing and duplicate answers, retries failures, and resumes from where it stopped. So far it has collected more than 245,000 responses.
+
+This is research for AI governance and observability. **Governance** asks if a model is fair and reliable enough to be trusted with a decision. **Observability** means recording what each model did, so problems can be seen and traced. Here, the pipeline keeps every model's answers and shows which ones are missing, repeated or failed.
 
 Three manuscripts from this work are under review. I'll share the findings here once they are published.
 

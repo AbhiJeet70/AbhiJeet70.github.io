@@ -1,0 +1,27 @@
+{% comment %} Projects listed by hand in _pages/about.md, drawn like the paper entries that follow them. {% endcomment %}
+<div class="publications">
+  <ol class="bibliography mb-0">
+    {% for work in page.selected_projects %}
+      <li>
+        <div class="row">
+          <div class="col col-sm-2 abbr">
+            <abbr class="badge rounded w-100" style="background-color:{{ work.color }}"><div>{{ work.badge }}</div></abbr>
+            <figure>
+              <img src="{{ work.image | relative_url }}" class="preview z-depth-1 rounded" width="100%" height="auto" alt="">
+            </figure>
+          </div>
+          <div class="col-sm-8">
+            <div class="title">{{ work.title }}</div>
+            <div class="author">{{ work.text }}</div>
+            <div class="periodical"><em>{{ work.note }}</em></div>
+            <div class="links">
+              {% for link in work.links %}
+                <a href="{{ link.url }}" class="btn btn-sm z-depth-0" role="button">{{ link.name }}</a>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</div>
