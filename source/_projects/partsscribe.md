@@ -35,7 +35,7 @@ I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/mai
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">
-    {% include figure.liquid loading="lazy" path="assets/img/covers/partsscribe.svg" alt="A manual page goes to the AI, which reads every row. Plain rules check the rows. An agent looks again at flagged rows and sends them back to the rules. A person reviews the result." class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid loading="lazy" path="assets/img/partsscribe-how.webp" alt="AI reads every row of a manual page, then plain rules check the rows. If none are doubtful, you review the list. If some are, an agent looks again for up to three turns: it can zoom in, fix a cell, confirm a row or ask a person. The rules check its work, and rows that are still unclear go to you." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 
