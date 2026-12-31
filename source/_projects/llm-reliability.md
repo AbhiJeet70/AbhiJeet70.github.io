@@ -22,6 +22,6 @@ The evaluation pipeline runs commercial and open-weight models through one workf
 
 This is research for responsible AI. **Fairness** asks if a model treats people equally. **Governance** asks if it's reliable enough to be trusted with a decision, and who checks it. **Observability** means recording what each model did, so problems can be seen and traced. Here, the pipeline keeps every model's answers and shows which ones are missing, repeated or failed.
 
-Three manuscripts from this work are under review. I'll share the findings here once they are published.
+One paper from this work was accepted at ACM TRUST 2027, and two manuscripts are under review. I'll share the findings here once they are published.
 
 **Tools:** Python, Azure OpenAI, OpenRouter, open-weight models, Slurm
