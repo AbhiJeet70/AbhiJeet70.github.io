@@ -1,0 +1,14 @@
+{% assign latest = site.news | last %}
+{% if latest %}
+  <div class="ticker">
+    <a class="ticker-window" href="#news">
+      <span class="ticker-text">{{ latest.content | remove: '<p>' | remove: '</p>' | strip }}</span>
+    </a>
+    <button
+      type="button"
+      aria-label="Pause the moving news"
+      aria-pressed="false"
+      onclick="const on = this.parentElement.classList.toggle('paused'); this.setAttribute('aria-pressed', on); this.firstElementChild.className = on ? 'fa-solid fa-play' : 'fa-solid fa-pause';"
+    ><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+  </div>
+{% endif %}

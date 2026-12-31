@@ -234,3 +234,143 @@ figure img[data-zoomable] {
   color: var(--global-theme-color);
   border-color: var(--global-theme-color);
 }
+
+/* News on the home page. A "New" badge with a soft blink marks fresh items. */
+.news table.table {
+  color: var(--global-text-color);
+  margin-bottom: 1.5rem;
+  background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+  border-left: 4px solid var(--global-theme-color);
+}
+
+.news table th,
+.news table td {
+  padding: 0.9rem 1rem;
+}
+
+.news-new {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 1rem;
+  background: #c8102e;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  animation: news-blink 1.6s ease-in-out infinite;
+}
+
+@keyframes news-blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-new {
+    animation: none;
+  }
+}
+
+/* The latest news moves from right to left under the menu. It stops on hover, on focus and with its button. */
+.ticker {
+  display: flex;
+  margin-bottom: 1.5rem;
+  background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+  border-left: 4px solid var(--global-theme-color);
+}
+
+.ticker-window {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0;
+  overflow: hidden;
+  color: var(--global-text-color);
+  white-space: nowrap;
+}
+
+.ticker-window:hover {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+.ticker-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: ticker-move 24s linear -4s infinite;
+}
+
+.ticker-window:hover .ticker-text,
+.ticker-window:focus-visible .ticker-text,
+.ticker.paused .ticker-text,
+.ticker.paused .news-new {
+  animation-play-state: paused;
+}
+
+.ticker button {
+  flex: none;
+  width: 2.75rem;
+  color: var(--global-theme-color);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+#news {
+  scroll-margin-top: 5rem;
+}
+
+@keyframes ticker-move {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-window {
+    padding-inline: 1rem;
+    white-space: normal;
+  }
+
+  .ticker-text {
+    padding-left: 0;
+    animation: none;
+  }
+
+  .ticker button {
+    display: none;
+  }
+}
+
+/* Dark is the default on screen, so printed pages switch back to dark text on white. */
+@media print {
+  html[data-theme="dark"] {
+    color-scheme: light;
+    --global-bg-color: #fff;
+    --global-text-color: #000;
+    --global-text-color-light: #595959;
+    --global-theme-color: #0f6049;
+    --global-hover-color: #0f6049;
+    --global-card-bg-color: #fff;
+    --global-divider-color: rgba(0, 0, 0, 0.1);
+  }
+
+  .table-dark,
+  .table-dark :is(td, th) {
+    color: #000 !important;
+  }
+
+  .ticker {
+    display: none;
+  }
+}
+
+/* The theme's section headings and one colour in the citations are too faint to read. */
+html .projects h2.category,
+html .publications h2.bibliography {
+  color: color-mix(in srgb, var(--global-text-color) 70%, transparent);
+}
+
+html[data-theme="dark"] .highlight .nc {
+  color: #6cb6ff;
+}
