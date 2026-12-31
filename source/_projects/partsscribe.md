@@ -41,6 +41,8 @@ Free AI models do the reading, and the agent uses the same ones: Google's Gemma 
 
 #### How it answers questions
 
+The 21,000 parts come from [Enginuity Bench](https://huggingface.co/datasets/enginuity2025/enginuity-bench), a public dataset built from US Army truck manuals. I built the search and the answers on top of it.
+
 This is retrieval-augmented generation (RAG). The app finds the manual pages that match the question, and the AI answers only from them. If the answer has a part number that isn't on those pages, the AI tries once more. If it's still wrong, the answer isn't shown.
 
 Search uses a Hugging Face model and Upstash Vector. Other AI apps can search the same pages through a Model Context Protocol (MCP) server, with read-only tools and a daily limit.
