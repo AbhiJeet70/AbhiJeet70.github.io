@@ -43,14 +43,16 @@ I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/mai
 - **The agent** must zoom in before it changes or confirms a row. It can only change flagged rows, and it stops after three turns.
 - **You** see the old value, the new value and the reason for every change.
 
-You can also ask about 21,000 parts in four public truck manuals. Answers come only from the manual pages, and part numbers are checked against them. Other AI apps can search the same pages through the Model Context Protocol (MCP), with read-only tools and a daily limit.
+The agent runs on LangGraph and LangChain, and reaches free AI models through OpenRouter.
+
+You can also ask about 21,000 parts in four public truck manuals. Search uses a Hugging Face model and Upstash Vector. Answers come only from the manual pages, and part numbers are checked against them. Other AI apps can search the same pages through a Model Context Protocol (MCP) server, with read-only tools and a daily limit.
+
+The site is written in TypeScript with Next.js and runs on Vercel. Accounts are kept in Neon Postgres, and Python scores the accuracy tests.
 
 #### The limits
 
 - I don't know yet if the agent beats one simple AI call. The simple call got all 53 practice rows right. My first version got 47, because the app cut off a table. I changed how it reads the page, and a test on 52 new tables will show if that helped.
 - The rules can't notice a wrong value that looks normal, so important values still need a person.
 - Manual search put the right page in its top five for 40 of 50 questions when the truck was chosen. I used the same questions to pick the search method, so new ones may do a little worse.
-
-**Tools:** TypeScript, Next.js, LangGraph, LangChain, Hugging Face, Upstash Vector, Postgres, Python
 
 This is my own project. It uses only public manuals, and no code or documents from my internship.
