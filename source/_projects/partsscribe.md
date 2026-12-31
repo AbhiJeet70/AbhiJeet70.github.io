@@ -51,7 +51,7 @@ The site is written in TypeScript with Next.js and runs on Vercel. Accounts are 
 
 #### The limits
 
-- I don't know yet if the agent beats one simple AI call. The simple call got all 53 practice rows right. My first version got 47, because the app cut off a table. I changed how it reads the page, and a test on 52 new tables will show if that helped.
+- I don't know yet if the agent beats one simple AI call. The simple call got all 53 practice rows right. My first version got 47: it cut off a table, which lost five rows, and misread one letter. I changed how it reads the page, and a test on 52 new tables will show if that helped.
 - The rules can't notice a wrong value that looks normal, so important values still need a person.
 - Manual search put the right page in its top five for 40 of 50 questions when the truck was chosen. I used the same questions to pick the search method, so new ones may do a little worse.
 
