@@ -25,12 +25,6 @@ Sample page from [Enginuity Bench](https://doi.org/10.57967/hf/8702), Kumar et a
 
 AI is quick at copying a parts list, but one wrong character orders the wrong part. The mistake is easy to miss, because a wrong part number looks just like a right one.
 
-#### What I found
-
-I tested against a public benchmark. Before trusting its answer key, I compared it with the printed pages. **8.3% of the part numbers in the answer key were wrong** (78 of the 944 I checked). An AI had written the answers, so a model that read the page correctly could be marked wrong.
-
-I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/main/results/key-fixes.json), and I score with both versions of the key.
-
 #### How it reads a page
 
 <div class="row justify-content-sm-center">

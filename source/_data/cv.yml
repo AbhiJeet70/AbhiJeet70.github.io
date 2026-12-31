@@ -47,9 +47,9 @@ cv:
         date: 2026-12
         summary: A live app that turns scanned manual pages into parts lists and answers questions from the manuals. [Project page](/projects/partsscribe/) and [code](https://github.com/AbhiJeet70/PartsScribe).
         highlights:
-          - Built and deployed a web app that turns a scanned manual page into a parts list for Excel. Its LangGraph agent can edit only the rows that validation rules flag, and it records every change.
-          - Found that 8.3% of 944 part numbers in a public benchmark's answer key were wrong, and published the corrections.
-          - Built RAG search across 1,536 manual pages. Each answer shows its source pages, and is held back if it gives a part number that isn't on them. An MCP server lets other AI apps search the same pages.
+          - Built and deployed a web app that turns a scanned manual page into a parts list that opens in Excel.
+          - Designed a LangGraph agent that corrects flagged rows from the page image, records every change and leaves unclear rows to a person.
+          - Built RAG search over 21,000 parts, with an MCP server for other AI apps. It cites source pages and withholds answers with part numbers not found on them.
 
     Education:
       - institution: Brock University
