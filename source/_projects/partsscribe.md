@@ -49,4 +49,12 @@ Search uses a Hugging Face model and Upstash Vector. Other AI apps can search th
 
 The site is written in TypeScript with Next.js and runs on Vercel. Accounts are kept in Neon Postgres, and Python scores the accuracy tests.
 
+#### Why I built it this way
+
+- **Plain rules check the AI's work**, because rules give the same result every time and cost nothing.
+- **Part numbers need an exact match**, because a similar number is a different part.
+- **The agent stops after three turns**, so it can't loop forever or use up the free limit.
+
+I'm testing it on 52 tables I didn't use while building it. [See the results so far](https://github.com/AbhiJeet70/PartsScribe#results-so-far).
+
 This is my own project. It uses only public manuals, and no code or documents from my internship.
