@@ -28,7 +28,7 @@ selected_projects:
     badge: AI governance
     color: "#8a5a10"
     image: /assets/img/covers/llm.webp
-    text: AI governance and observability research across 245,000+ model responses
+    text: Fair AI, governance and observability research across 245,000+ model responses
     note: THREADS Lab, Brock University. Three manuscripts under review
     links:
       - { name: Summary, url: /projects/llm-reliability/ }
@@ -42,7 +42,7 @@ latest_posts:
   enabled: false
 ---
 
-My research is mainly about **AI safety**: secure AI, AI governance and AI observability. I study how AI models fail, and I want to build ones that hold up.
+My research is mainly about **AI safety**: secure AI, responsible and fair AI, AI governance and AI observability. I study how AI models fail, and I want to build ones that hold up.
 
 I built [PartsScribe](/projects/partsscribe/), a live app where an AI agent reads parts lists, double-checks the doubtful rows and leaves the unclear ones to a person. Through [Mitacs](https://www.mitacs.ca) and [Interconnect Dynamics](https://i-interconnect.com/), I also built an [AI application that reads engineering documents](/projects/document-extraction/).
 
