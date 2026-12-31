@@ -1,14 +1,14 @@
 ---
 layout: page
 title: PartsScribe
-description: An AI agent that reads parts lists and double-checks the doubtful rows
+description: Turns scanned manual pages into parts lists, and answers questions from the manuals
 img: assets/img/covers/partsscribe.webp
 importance: 1
 category: research and development
 permalink: /projects/partsscribe/
 ---
 
-Upload a page from an equipment manual and get its parts list as a table. An AI agent looks again at the rows that seem wrong, and leaves the unclear ones to you.
+Upload a page from an equipment manual and get its parts list as a table you can open in Excel. You can also ask about 21,000 parts in four public truck manuals, and every answer shows the pages it came from.
 
 **[Open a finished example](https://partsscribe.vercel.app/scan?example=1)** · **[Try the live app](https://partsscribe.vercel.app)** · **[View the code](https://github.com/AbhiJeet70/PartsScribe)**
 
@@ -31,7 +31,7 @@ I tested against a public benchmark. Before trusting its answer key, I compared 
 
 I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/main/results/key-fixes.json), and I score with both versions of the key.
 
-#### How it works
+#### How it reads a page
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">
@@ -45,7 +45,11 @@ I published the [corrections](https://github.com/AbhiJeet70/PartsScribe/blob/mai
 
 Free AI models do the reading, and the agent uses the same ones: Google's Gemma 4 first, then Particle 1 and NVIDIA's Nemotron if it's busy. They are reached through OpenRouter, and the agent runs on LangGraph and LangChain.
 
-You can also ask about 21,000 parts in four public truck manuals. Search uses a Hugging Face model and Upstash Vector. Answers come only from the manual pages, and part numbers are checked against them. Other AI apps can search the same pages through a Model Context Protocol (MCP) server, with read-only tools and a daily limit.
+#### How it answers questions
+
+This is retrieval-augmented generation (RAG). The app finds the manual pages that match the question, and the AI answers only from them. If the answer has a part number that isn't on those pages, the AI tries once more. If it's still wrong, the answer isn't shown.
+
+Search uses a Hugging Face model and Upstash Vector. Other AI apps can search the same pages through a Model Context Protocol (MCP) server, with read-only tools and a daily limit.
 
 The site is written in TypeScript with Next.js and runs on Vercel. Accounts are kept in Neon Postgres, and Python scores the accuracy tests.
 
@@ -53,6 +57,6 @@ The site is written in TypeScript with Next.js and runs on Vercel. Accounts are 
 
 - I don't know yet if the agent beats one simple AI call. The simple call got all 53 practice rows right. My first version got 47: it cut off a table, which lost five rows, and misread one letter. I changed how it reads the page, and a test on 52 new tables will show if that helped.
 - The rules can't notice a wrong value that looks normal, so important values still need a person.
-- Manual search put the right page in its top five for 40 of 50 questions when the truck was chosen. I used the same questions to pick the search method, so new ones may do a little worse.
+- Manual search put the right page in its top five for 40 of 50 questions when the truck was chosen. I used the same questions to pick the search method, so new ones may do a little worse. I haven't measured how often the written answers are right.
 
 This is my own project. It uses only public manuals, and no code or documents from my internship.

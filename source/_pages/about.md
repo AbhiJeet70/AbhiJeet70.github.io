@@ -18,7 +18,7 @@ selected_projects:
     badge: Agentic AI
     color: "#1f5f9e"
     image: /assets/img/covers/partsscribe.webp
-    text: An AI agent that reads parts lists and double-checks its own reading
+    text: Turns scanned manual pages into parts lists, and answers questions from the manuals
     note: Live app, 2026
     links:
       - { name: Live app, url: "https://partsscribe.vercel.app" }
@@ -44,7 +44,7 @@ latest_posts:
 
 My research is mainly about **AI safety**: secure AI, responsible and fair AI, AI governance and AI observability. I study how AI models fail, and I want to build ones that hold up.
 
-I built [PartsScribe](/projects/partsscribe/), a live app where an AI agent reads parts lists, double-checks the doubtful rows and leaves the unclear ones to a person. Through [Mitacs](https://www.mitacs.ca) and [Interconnect Dynamics](https://i-interconnect.com/), I also built an [AI application that reads engineering documents](/projects/document-extraction/).
+I built [PartsScribe](/projects/partsscribe/), a live app that turns a scanned manual page into a parts list you can open in Excel. You can also ask about 21,000 parts in four truck manuals, and every answer shows the pages it came from. Through [Mitacs](https://www.mitacs.ca) and [Interconnect Dynamics](https://i-interconnect.com/), I also built an [AI application that reads engineering documents](/projects/document-extraction/).
 
 In the [THREADS Lab](https://threadslab.org/) with [Prof. Naser Ezzati-Jivan](https://threadslab.org/tabs/bio/), I study [how fair and reliable the decisions of large language models are](/projects/llm-reliability/). Three manuscripts are under review, based on tests of more than 245,000 model responses.
 

@@ -44,11 +44,11 @@ cv:
       - name: PartsScribe
         url: https://partsscribe.vercel.app
         date: 2026-12
-        summary: A live app that reads parts lists from equipment manuals. [Project page](/projects/partsscribe/) and [code](https://github.com/AbhiJeet70/PartsScribe).
+        summary: A live app that turns scanned manual pages into parts lists and answers questions from the manuals. [Project page](/projects/partsscribe/) and [code](https://github.com/AbhiJeet70/PartsScribe).
         highlights:
-          - Built and deployed an AI agent with LangGraph that zooms in on doubtful rows, then fixes them, confirms them or leaves them to a person.
+          - Built and deployed a web app that turns a scanned manual page into a parts list for Excel. Its LangGraph agent can edit only the rows that validation rules flag, and it records every change.
           - Compared 944 part numbers in a public benchmark's answer key with the printed pages, found 78 that did not match, and published the corrections.
-          - Built search across 1,536 manual pages, and an MCP server with read-only tools and daily limits so other AI apps can use it.
+          - Built RAG search across 1,536 manual pages. Each answer shows its source pages, and is held back if it gives a part number that isn't on them. An MCP server lets other AI apps search the same pages.
 
     Education:
       - institution: Brock University
