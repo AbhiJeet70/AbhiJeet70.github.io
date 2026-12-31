@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: AI safety and governance researcher, moving into agentic AI development
+subtitle: I build and test AI agents, with a background in AI safety research
 
 profile:
   align: right
@@ -50,4 +50,4 @@ In the [THREADS Lab](https://threadslab.org/) with [Prof. Naser Ezzati-Jivan](ht
 
 My [MSc thesis](https://hdl.handle.net/10464/19694) at [Brock University](https://brocku.ca), supervised by [Prof. Renata Dividino](https://sites.google.com/view/renatadividino/home), was about hidden "backdoor" attacks on graph neural networks: a model learns a planted pattern, looks normal in everyday tests, then gives the answer an attacker chose. I designed two models with a defence built in. On one benchmark, attacks that succeeded 70–97% of the time on a standard model succeeded 0–20% of the time on [SPROUT-GNN](/projects/sprout-gnn/).
 
-**I'm looking for an industry role** where I can test AI systems properly and help build ones people can rely on. You can start with my [projects](/projects/), [publications](/publications/) or [CV](/cv/).
+**I'm looking for an industry role** where I can test AI systems properly and help build ones people can rely on. You can start with my [projects](/projects/), [publications](/publications/) or [CV](/cv/) ([PDF](/assets/pdf/Abhijeet-Dhali-CV.pdf)).

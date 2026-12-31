@@ -1,6 +1,6 @@
 cv:
   name: Abhijeet Dhali
-  label: AI safety and governance researcher, moving into agentic AI development
+  label: AI agent development and testing, with a background in AI safety research
   email: abhi041096@gmail.com
   location: Toronto, Ontario
   summary: AI safety researcher with four peer-reviewed papers on model security. I now study fairness, governance and observability in large language models, and I'm looking for an industry role in agentic AI development.
@@ -17,6 +17,7 @@ cv:
         position: Mitacs Accelerate Research Intern
         location: St. Catharines, Ontario
         date: 2026-12
+        first: true # shown above the ongoing jobs, see _plugins/cv_first.rb
         summary: Completed December 2026 with [Interconnect Dynamics](https://i-interconnect.com/). Supervised by [Prof. Naser Ezzati-Jivan](https://threadslab.org/tabs/bio/), [THREADS Lab](https://threadslab.org/).
         highlights:
           - Defined and documented requirements for a web application that extracts bills of materials from engineering documents.
